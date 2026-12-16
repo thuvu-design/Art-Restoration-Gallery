@@ -1,6 +1,22 @@
-*{
-	font-family: ;
+
+h1{
+	font-family:"Ms Madi", cursive;
+	font-size: 120px;
+	color: rgb(206, 163, 9);
+	text-align: center;
+	margin-top: 10px;
+	margin-bottom: 0;
+
 }
+
+h2{
+	 font-family: "Moon Dance", cursive;
+	 font-size: 2.5em;
+	 color: rgb(52, 35, 13);
+	 text-align: center;
+	 margin-top: 20px;
+}
+
 body{
 	background: white;
 	width: 100%;
