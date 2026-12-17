@@ -1,82 +1,43 @@
 
+div img{
+max-width: 500px;
+margin-left: 100px;
 
-h1 {
-	font-size: 3em;
-	border: 7px outset black;
-	display: inline-block;
-	margin-right: 670px;
 }
 
-.LEFT {
-	max-width: 130px;
-	padding-left: 14px;
-	text-align: left;
+.Art5, .Artfail2, img{
+	max-height: 500px;
+	width: auto;
+}
+
+p {
+	font-family: "Moon Dance", cursive;
+	color:rgb(52, 35, 13);
+	font-size: 2em;
+	font-weight: 600;
+	
+}
+
+.Art1 p {
 	margin-left: 250px;
 }
 
-.RIGHT {
-	max-width: 160px;
-	padding-left: 15px;
-	margin-left: auto;
-	margin-right: 250px;
+.Art2 p {
+	margin-left: 200px;
 }
 
-.BACK {
-	font-size: 2.75em;
-	border: 7px outset black;
-	padding: 10px;
-	max-width: 130px;
-	position:fixed;
-   	right:20px;
-   	bottom:0px;
-}
-.horizontal {
-	width: 100%;
-	height: 7px;
-	background-color: black;
-	position: absolute;
-	top:130px;
-	left: 0px;
+.Grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
 
-.line {
-	width: 100%;
-	height: 10px;
-	background-color: black;
-	position: absolute;
-	top: 40px;
-	left: 0px;
+
+.Grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 50px;
 }
 
-h3 {
-	text-align: center;
-	padding-top: 0px;
+.Fail{
+	margin-top: 100px;
 }
-
-.Next {
-	border: 7px outset black;
-	padding-left: 10px;
-}
-h4 {
-	font-size: 3em;
-	text-align: center;
-	margin-top: 50px;
-	margin-bottom: 0px;
-}
-
-.Scenery {
-	display: block;
-	max-width: 50%;
-	max-height: auto;
-	margin: auto;
-	margin-top: 10px;
-}
-
-.Beauty {
-	display: block;
-	max-width: 25%;
-	max-height: auto;
-	margin: auto;
-	margin-top: 10px;
-}
-
