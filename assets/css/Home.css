@@ -26,6 +26,28 @@ p {
 	margin-left: 200px;
 }
 
+.Art3 p {
+	margin-left: 150px;
+}
+
+.Art4 p {
+	margin-left: 260px;
+}
+
+.Art5 p {
+	margin-left: 150px;
+}
+
+.Artfail1 p {
+	margin-left: 200px;
+}
+
+.Artfail2 p {
+	margin-left: 150px;
+}
+
+
+
 .Grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
