@@ -17,6 +17,11 @@ h2{
 	 margin-top: 20px;
 }
 
+p {
+	font-family: "Moon Dance", cursive;
+	font-weight: 600;
+}
+
 body{
 	background: white;
 	width: 100%;
