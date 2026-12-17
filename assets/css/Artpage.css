@@ -47,3 +47,35 @@ p {
 .link a{
 	text-decoration: underline;
 }
+
+.Potrait img{
+	max-height: 600px;
+	width: auto;
+	margin-left: 100px;
+	margin-top: 0;
+
+}
+
+.Potrait1 img{
+	max-height: 600px;
+	width: auto;
+	margin-left: 150px;
+	margin-top: 0;
+
+}
+
+.Potrait2 img{
+	max-height: 600px;
+	width: auto;
+	margin-left: 220px;
+	margin-top: 0;
+
+}
+
+.Potrait3 img{
+	max-height: 600px;
+	width: auto;
+	margin-left: 70px;
+	margin-top: 0;
+
+}
